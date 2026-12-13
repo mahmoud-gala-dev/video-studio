@@ -45,6 +45,7 @@
 npm install
 npm run dev      # http://localhost:5173
 npm test         # 33 اختبار للمنطق وشبكة OpenRouter (fetch موقوف)
+npm run test:e2e # 15 فحص في متصفح حقيقي: بريف ← سكربت ← برومبت ← ستوري بورد (بشبكة وهمية)
 npm run build    # يبني في dist/
 ```
 
@@ -68,7 +69,7 @@ src/
   lib/idb.js              تخزين الكادرات في IndexedDB + تصغير الصور
   ui/index.jsx            أزرار، حقول، مودال، منتقي نماذج، أيقونات
   steps/                  Brief · Reference · Script · Prompt · Storyboard · Export
-tests/                    33 اختبار (node --test مش محتاج)
+tests/                    run.mjs + openrouter.test.mjs (33) + e2e.mjs (15 فحص متصفح)
 ```
 
 ## حدود معروفة
