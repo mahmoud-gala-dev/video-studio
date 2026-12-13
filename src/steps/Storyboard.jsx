@@ -185,12 +185,13 @@ export default function Storyboard({
             ) : null}
           </div>
           <textarea
-            className="textarea"
+            className="textarea no-print"
             style={{ minHeight: 70, fontSize: 13.5 }}
             rows={Math.min(10, Math.max(3, Math.ceil((board.style_bible || '').length / 70)))}
             value={board.style_bible}
             onChange={(e) => setBoard({ style_bible: e.target.value })}
           />
+          <div className="print-only bible-print">{board.style_bible}</div>
         </div>
       ) : null}
 
@@ -280,6 +281,7 @@ export default function Storyboard({
                   </Field>
                 </div>
 
+                <div className="no-print">
                 <Collapse
                   title={t('برومبت الكادر', 'Keyframe prompt')}
                   right={<CopyBtn text={keyPrompt} label="" copiedLabel="" />}
@@ -295,6 +297,12 @@ export default function Storyboard({
                     {t('لو فاضي، الاستوديو بيستخدم البرومبت البديل المبني على اللقطة.', 'If empty, the studio falls back to a prompt built from the shot.')}
                   </div>
                 </Collapse>
+                </div>
+
+                <div className="print-only shot-kf">
+                  <b>Keyframe prompt</b>
+                  <div>{keyPrompt}</div>
+                </div>
 
                 <div className="row between no-print" style={{ marginTop: 'auto', paddingTop: 4 }}>
                   <span className="tiny muted">

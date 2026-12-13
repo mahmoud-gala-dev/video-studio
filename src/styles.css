@@ -1343,11 +1343,122 @@ html[data-theme='light'] .shot-frame {
 }
 
 /* ================================================================ print */
+@page {
+  margin: 12mm;
+}
+
 @media print {
+  :root,
+  html[data-theme='light'],
+  html[data-theme='dark'] {
+    --bg: #fff;
+    --bg-soft: #fff;
+    --panel: #fff;
+    --panel-2: #fff;
+    --panel-3: #fff;
+    --text: #111;
+    --text-2: #222;
+    --muted: #555;
+    --line: #c8c8c8;
+    --line-soft: #ddd;
+    --accent: #4b32d6;
+    --accent-soft: #f1eeff;
+  }
+
   body {
     background: #fff;
-    color: #000;
+    color: #111;
   }
+
+  .input,
+  .textarea,
+  .select {
+    background: #fff !important;
+    border: 1px solid #d6d6d6 !important;
+    color: #111 !important;
+    box-shadow: none !important;
+  }
+
+  .badge,
+  .shot-badge .badge {
+    background: #fff !important;
+    color: #111 !important;
+    border: 1px solid #bbb !important;
+  }
+
+  .shot-frame {
+    background: #f4f4f4 !important;
+    border-bottom: 1px solid #ccc;
+    aspect-ratio: 16 / 9;
+  }
+
+  .shot-body {
+    gap: 4px;
+    padding: 8px 10px 10px;
+  }
+
+  .shot-body .field > label,
+  .shot-body .label {
+    font-size: 8px;
+  }
+
+  .shot-body .input,
+  .shot-body .textarea {
+    font-size: 9.5px;
+    padding: 2px 5px;
+    min-height: 0;
+    line-height: 1.4;
+  }
+
+  .shot-body .textarea {
+    min-height: 26px;
+    resize: none;
+  }
+
+  .shot .grid {
+    gap: 4px !important;
+  }
+
+  .shot-badge {
+    inset-block-start: 6px;
+    inset-inline-start: 6px;
+  }
+
+  .board-grid {
+    gap: 8px;
+  }
+
+  .shot-kf {
+    font-size: 8.5px;
+  }
+
+  .shot-kf {
+    font-size: 10.5px;
+    line-height: 1.5;
+    border-top: 1px dashed #ccc;
+    padding-top: 6px;
+    margin-top: 4px;
+  }
+
+  .shot-kf b {
+    font-size: 9px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #555;
+    display: block;
+  }
+
+  .shot-kf div {
+    direction: ltr;
+    text-align: left;
+  }
+
+  .bible-print {
+    font-size: 11.5px;
+    line-height: 1.7;
+    margin-top: 4px;
+  }
+
   body::before,
   .sidebar,
   .topbar,

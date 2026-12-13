@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Icon, Btn, Badge, Field, Modal, ModelPicker, Select, Spinner } from './ui';
+import { Icon, Btn, Badge, Field, Modal, ModelPicker, Select } from './ui';
 import { useT } from './lib/i18n';
 import { formatPrice } from './lib/openrouter';
 import * as store from './lib/storage';

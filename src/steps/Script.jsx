@@ -1,7 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Icon, Btn, Badge, Field, Empty } from '../ui';
 import { useT } from '../lib/i18n';
-import { labelOf, VO_LANGS } from '../lib/prompts';
 
 const countWords = (s) => (String(s || '').trim() ? String(s).trim().split(/\s+/).length : 0);
 
